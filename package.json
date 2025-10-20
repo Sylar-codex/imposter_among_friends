@@ -1,0 +1,27 @@
+{
+  "name": "imposter_among_friends",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "compile": "tsc",
+    "start": "npm run compile && node ./dist/index.js",
+    "dev": "tsx watch src/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "type": "module",
+  "dependencies": {
+    "@graphql-yoga/node": "^3.9.1",
+    "@types/node": "^24.8.1",
+    "graphql": "^16.11.0",
+    "graphql-yoga": "^5.16.0",
+    "mongoose": "^8.19.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  },
+  "devDependencies": {
+    "@types/mongoose": "^5.11.97"
+  }
+}
